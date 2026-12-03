@@ -267,7 +267,9 @@ $$Y=B^{-1}\begin{pmatrix}5&35\\9&45\end{pmatrix}=\frac13\begin{pmatrix}3(5)-3(9)
 
 $$Y=\begin{pmatrix}-4&-10\\-1&5\end{pmatrix}$$
 
-**Comprobación:** $BY=\begin{pmatrix}8-3&20+15\\12-3&30+15\end{pmatrix}=\begin{pmatrix}5&35\\9&45\end{pmatrix}$ ✓
+**Comprobación:**
+
+$$BY=\begin{pmatrix}8-3&20+15\\12-3&30+15\end{pmatrix}=\begin{pmatrix}5&35\\9&45\end{pmatrix}$$ ✓
 
 ---
 
