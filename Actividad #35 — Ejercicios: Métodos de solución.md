@@ -22,7 +22,9 @@ Los demás determinantes también dan cero ($D_y=0$ y $D_z=0$). Como $D=0$, **Cr
 - Sustituyendo en la 1.ª: $-3-3y+3z=-12 \Rightarrow -y+z=-3 \Rightarrow z=y-3$.
 - Sustituyendo en la 2.ª: $5+y-z=8 \Rightarrow z=y-3$ (la misma ecuación).
 
-**Resultado:** infinitas soluciones: $x=1,\; y=t,\; z=t-3$, con $t\in\mathbb{R}$.
+**Resultado:** infinitas soluciones, con $t\in\mathbb{R}$:
+
+$$x=1,\; y=t,\; z=t-3$$
 
 ---
 
@@ -42,7 +44,9 @@ $$D_c=\begin{vmatrix}0&5&10\\1&0&-13\\-4&2&8\end{vmatrix}=0-5(8-52)+10(2)=220+20
 
 $$a=\frac{-300}{60}=-5,\qquad b=\frac{360}{60}=6,\qquad c=\frac{240}{60}=4$$
 
-**Resultado:** $(a,b,c)=(-5,\,6,\,4)$
+**Resultado:**
+
+$$(a,b,c)=(-5,\,6,\,4)$$
 
 **Comprobación:** $5(6)-5(4)=10$ ✓; $-5-8=-13$ ✓; $20+12-24=8$ ✓
 
@@ -62,7 +66,9 @@ $$D_z=\begin{vmatrix}1&0&2\\-4&6&-10\\-6&5&-21\end{vmatrix}=1(-126+50)-0+2(-20+3
 
 $$x=\frac{-88}{-22}=4,\qquad y=\frac{-22}{-22}=1,\qquad z=\frac{-44}{-22}=2$$
 
-**Resultado:** $(x,y,z)=(4,\,1,\,2)$
+**Resultado:**
+
+$$(x,y,z)=(4,\,1,\,2)$$
 
 **Comprobación:** $4-2=2$ ✓; $-16+6=-10$ ✓; $-24+5-2=-21$ ✓
 
@@ -82,7 +88,9 @@ $$D_z=\begin{vmatrix}4&-6&-3\\2&0&-6\\3&-4&5\end{vmatrix}=4(-24)+6(10+18)-3(-8)=
 
 $$x=\frac{96}{-32}=-3,\qquad y=\frac{64}{-32}=-2,\qquad z=\frac{96}{-32}=-3$$
 
-**Resultado:** $(x,y,z)=(-3,\,-2,\,-3)$
+**Resultado:**
+
+$$(x,y,z)=(-3,\,-2,\,-3)$$
 
 **Comprobación:** $-12+12-3=-3$ ✓; $-9+8+6=5$ ✓
 
@@ -98,7 +106,9 @@ Como $D=0$, no hay solución única. Restando la 1.ª y la 2.ª ecuación: $6y-6
 
 Con $z=y-7$ en la 1.ª: $-x+2y-5(y-7)=26 \Rightarrow -x-3y+35=26 \Rightarrow x=9-3y$.
 
-**Resultado:** infinitas soluciones: $x=9-3t,\; y=t,\; z=t-7$, con $t\in\mathbb{R}$.
+**Resultado:** infinitas soluciones, con $t\in\mathbb{R}$:
+
+$$x=9-3t,\; y=t,\; z=t-7$$
 
 **Comprobación (2.ª ecuación):** $-(9-3t)-4t+(t-7)=-16$ ✓
 
@@ -118,7 +128,9 @@ $$D_z=\begin{vmatrix}-3&-5&11\\0&0&-12\\5&-1&17\end{vmatrix}=12\begin{vmatrix}-3
 
 $$x=\frac{212}{112}=\frac{53}{28},\qquad y=\frac{-508}{112}=-\frac{127}{28},\qquad z=\frac{336}{112}=3$$
 
-**Resultado:** $(x,y,z)=\left(\tfrac{53}{28},\,-\tfrac{127}{28},\,3\right)$
+**Resultado:**
+
+$$(x,y,z)=\left(\tfrac{53}{28},\,-\tfrac{127}{28},\,3\right)$$
 
 **Comprobación:** $z=3$ ✓ (de $-4z=-12$); $5\cdot\tfrac{53}{28}+\tfrac{127}{28}+3=\tfrac{265+127+84}{28}=\tfrac{476}{28}=17$ ✓
 
@@ -140,7 +152,9 @@ $$D_t=\begin{vmatrix}-6&1&-2\\3&0&-15\\6&-5&-8\end{vmatrix}=-6(0-75)-1(-24+90)-2
 
 $$r=\frac{-207}{69}=-3,\qquad s=\frac{-138}{69}=-2,\qquad t=\frac{414}{69}=6$$
 
-**Resultado:** $(r,s,t)=(-3,\,-2,\,6)$
+**Resultado:**
+
+$$(r,s,t)=(-3,\,-2,\,6)$$
 
 **Comprobación:** $18-2-18=-2$ ✓; $-9-6=-15$ ✓; $-18+10=-8$ ✓
 
@@ -160,7 +174,9 @@ $$D_c=\begin{vmatrix}5&4&-16\\2&4&-24\\6&0&-2\end{vmatrix}=5(-8-0)-4(-4+144)-16(
 
 $$a=\frac{0}{108}=0,\qquad b=\frac{-432}{108}=-4,\qquad c=\frac{-216}{108}=-2$$
 
-**Resultado:** $(a,b,c)=(0,\,-4,\,-2)$
+**Resultado:**
+
+$$(a,b,c)=(0,\,-4,\,-2)$$
 
 **Comprobación:** $-16=-16$ ✓; $-16-8=-24$ ✓; $-2=-2$ ✓
 
@@ -181,7 +197,9 @@ $$\begin{pmatrix}0&0\\5&-5\end{pmatrix}X=\begin{pmatrix}-6+6\\8+2\end{pmatrix}=\
 - Fila 1: $0=0$ (siempre se cumple).
 - Fila 2: $5x_1-5x_2=10 \Rightarrow x_1=x_2+2$.
 
-**Resultado:** infinitas soluciones: $X=\begin{pmatrix}t+2\\t\end{pmatrix}$, con $t\in\mathbb{R}$.
+**Resultado:** infinitas soluciones, con $t\in\mathbb{R}$:
+
+$$X=\begin{pmatrix}t+2\\t\end{pmatrix}$$
 
 ---
 
@@ -201,7 +219,9 @@ $$A^{-1}=\frac{1}{-10}\begin{pmatrix}0&-5\\-2&10\end{pmatrix}=\begin{pmatrix}0&\
 
 $$Z=A^{-1}\begin{pmatrix}30&15\\16&0\end{pmatrix}=\begin{pmatrix}8&0\\6-16&3\end{pmatrix}=\begin{pmatrix}8&0\\-10&3\end{pmatrix}$$
 
-**Resultado:** $Z=\begin{pmatrix}8&0\\-10&3\end{pmatrix}$
+**Resultado:**
+
+$$Z=\begin{pmatrix}8&0\\-10&3\end{pmatrix}$$
 
 ---
 
@@ -221,7 +241,9 @@ $$A^{-1}=\frac{1}{-10}\begin{pmatrix}8&2\\-7&-3\end{pmatrix}$$
 
 $$C=\frac{1}{-10}\begin{pmatrix}8+22\\-7-33\end{pmatrix}=\frac{1}{-10}\begin{pmatrix}30\\-40\end{pmatrix}=\begin{pmatrix}-3\\4\end{pmatrix}$$
 
-**Resultado:** $C=\begin{pmatrix}-3\\4\end{pmatrix}$
+**Resultado:**
+
+$$C=\begin{pmatrix}-3\\4\end{pmatrix}$$
 
 ---
 
@@ -241,7 +263,9 @@ $$B^{-1}=\frac13\begin{pmatrix}3&-3\\3&-2\end{pmatrix}$$
 
 $$Y=B^{-1}\begin{pmatrix}5&35\\9&45\end{pmatrix}=\frac13\begin{pmatrix}3(5)-3(9)&3(35)-3(45)\\3(5)-2(9)&3(35)-2(45)\end{pmatrix}=\frac13\begin{pmatrix}-12&-30\\-3&15\end{pmatrix}=\begin{pmatrix}-4&-10\\-1&5\end{pmatrix}$$
 
-**Resultado:** $Y=\begin{pmatrix}-4&-10\\-1&5\end{pmatrix}$
+**Resultado:**
+
+$$Y=\begin{pmatrix}-4&-10\\-1&5\end{pmatrix}$$
 
 **Comprobación:** $BY=\begin{pmatrix}8-3&20+15\\12-3&30+15\end{pmatrix}=\begin{pmatrix}5&35\\9&45\end{pmatrix}$ ✓
 
@@ -263,7 +287,9 @@ $$A^{-1}=\frac12\begin{pmatrix}-6&-5\\-2&-2\end{pmatrix}$$
 
 $$C=\frac12\begin{pmatrix}156-170&42-20\\52-68&14-8\end{pmatrix}=\frac12\begin{pmatrix}-14&22\\-16&6\end{pmatrix}=\begin{pmatrix}-7&11\\-8&3\end{pmatrix}$$
 
-**Resultado:** $C=\begin{pmatrix}-7&11\\-8&3\end{pmatrix}$
+**Resultado:**
+
+$$C=\begin{pmatrix}-7&11\\-8&3\end{pmatrix}$$
 
 ---
 
@@ -283,7 +309,9 @@ $$A^{-1}=\frac14\begin{pmatrix}-1&-6\\1&2\end{pmatrix}$$
 
 $$X=\frac14\begin{pmatrix}10-18&22-18\\-10+6&-22+6\end{pmatrix}=\frac14\begin{pmatrix}-8&4\\-4&-16\end{pmatrix}=\begin{pmatrix}-2&1\\-1&-4\end{pmatrix}$$
 
-**Resultado:** $X=\begin{pmatrix}-2&1\\-1&-4\end{pmatrix}$
+**Resultado:**
+
+$$X=\begin{pmatrix}-2&1\\-1&-4\end{pmatrix}$$
 
 ---
 
@@ -303,7 +331,9 @@ $$B^{-1}=\frac16\begin{pmatrix}-7&11\\2&-4\end{pmatrix}$$
 
 $$Y=\frac16\begin{pmatrix}161-209\\-46+76\end{pmatrix}=\frac16\begin{pmatrix}-48\\30\end{pmatrix}=\begin{pmatrix}-8\\5\end{pmatrix}$$
 
-**Resultado:** $Y=\begin{pmatrix}-8\\5\end{pmatrix}$
+**Resultado:**
+
+$$Y=\begin{pmatrix}-8\\5\end{pmatrix}$$
 
 ---
 
@@ -323,7 +353,9 @@ $$A^{-1}=\frac17\begin{pmatrix}3&-2\\-1&3\end{pmatrix}$$
 
 $$X=\frac17\begin{pmatrix}-27+20\\9-30\end{pmatrix}=\frac17\begin{pmatrix}-7\\-21\end{pmatrix}=\begin{pmatrix}-1\\-3\end{pmatrix}$$
 
-**Resultado:** $X=\begin{pmatrix}-1\\-3\end{pmatrix}$
+**Resultado:**
+
+$$X=\begin{pmatrix}-1\\-3\end{pmatrix}$$
 
 ---
 
@@ -331,19 +363,19 @@ $$X=\frac17\begin{pmatrix}-27+20\\9-30\end{pmatrix}=\frac17\begin{pmatrix}-7\\-2
 
 | # | Resultado |
 |---|-----------|
-| 53 | Infinitas soluciones: $(1,\,t,\,t-3)$ |
-| 54 | $(a,b,c)=(-5,\,6,\,4)$ |
-| 55 | $(x,y,z)=(4,\,1,\,2)$ |
-| 56 | $(x,y,z)=(-3,\,-2,\,-3)$ |
-| 57 | Infinitas soluciones: $(9-3t,\,t,\,t-7)$ |
-| 58 | $(x,y,z)=(\tfrac{53}{28},\,-\tfrac{127}{28},\,3)$ |
-| 59 | $(r,s,t)=(-3,\,-2,\,6)$ |
-| 60 | $(a,b,c)=(0,\,-4,\,-2)$ |
-| 61 | Infinitas soluciones: $X=\begin{pmatrix}t+2\\t\end{pmatrix}$ |
-| 62 | $Z=\begin{pmatrix}8&0\\-10&3\end{pmatrix}$ |
-| 63 | $C=\begin{pmatrix}-3\\4\end{pmatrix}$ |
-| 64 | $Y=\begin{pmatrix}-4&-10\\-1&5\end{pmatrix}$ |
-| 65 | $C=\begin{pmatrix}-7&11\\-8&3\end{pmatrix}$ |
-| 66 | $X=\begin{pmatrix}-2&1\\-1&-4\end{pmatrix}$ |
-| 67 | $Y=\begin{pmatrix}-8\\5\end{pmatrix}$ |
-| 68 | $X=\begin{pmatrix}-1\\-3\end{pmatrix}$ |
+| 53 | Infinitas soluciones: `(x, y, z) = (1, t, t − 3)`, con t ∈ ℝ |
+| 54 | `(a, b, c) = (−5, 6, 4)` |
+| 55 | `(x, y, z) = (4, 1, 2)` |
+| 56 | `(x, y, z) = (−3, −2, −3)` |
+| 57 | Infinitas soluciones: `(x, y, z) = (9 − 3t, t, t − 7)`, con t ∈ ℝ |
+| 58 | `(x, y, z) = (53/28, −127/28, 3)` |
+| 59 | `(r, s, t) = (−3, −2, 6)` |
+| 60 | `(a, b, c) = (0, −4, −2)` |
+| 61 | Infinitas soluciones: `X = [t + 2 ; t]` (matriz columna), con t ∈ ℝ |
+| 62 | `Z = [8 0 ; −10 3]` (fila 1: 8, 0; fila 2: −10, 3) |
+| 63 | `C = [−3 ; 4]` (matriz columna) |
+| 64 | `Y = [−4 −10 ; −1 5]` (fila 1: −4, −10; fila 2: −1, 5) |
+| 65 | `C = [−7 11 ; −8 3]` (fila 1: −7, 11; fila 2: −8, 3) |
+| 66 | `X = [−2 1 ; −1 −4]` (fila 1: −2, 1; fila 2: −1, −4) |
+| 67 | `Y = [−8 ; 5]` (matriz columna) |
+| 68 | `X = [−1 ; −3]` (matriz columna) |
